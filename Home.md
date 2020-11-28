@@ -1,7 +1,7 @@
 Welcome to the EDO-PI wiki!
 
-* [How to install](How to install)
-* [How to use](How to use)
+* [How to install](How-to-install)
+* [How to use](How-to-use)
 
 Licenses: GPL v3 for the code, CC-BY-SA for the documentation.
 
