@@ -1,1 +1,33 @@
 TODO
+
+![Harmonic ratios layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%201%20-%20300%20ppi.png?raw=true)
+
+![Harmonic ratios names on layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%202%20-%20300%20ppi.png?raw=true)
+
+![Off, white, color, info](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%203%20-%20300%20ppi.png?raw=true)
+
+![Ratios complements](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%204%20-%20300%20ppi.png?raw=true)
+
+![Circle of ratios](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%205%20-%20300%20ppi.png?raw=true)
+
+![EDO 5](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%206%20-%20300%20ppi.png?raw=true)
+
+![EDO 9](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%207%20-%20300%20ppi.png?raw=true)
+
+![EDO 12](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%208%20-%20300%20ppi.png?raw=true)
+
+![EDO 17](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%209%20-%20300%20ppi.png?raw=true)
+
+![EDO 19](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2010%20-%20300%20ppi.png?raw=true)
+
+![EDO 22](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2011%20-%20300%20ppi.png?raw=true)
+
+![EDO submenu](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2012%20-%20300%20ppi.png?raw=true)
+
+![General layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2013%20-%20300%20ppi.png?raw=true)
+
+![MPE Settings](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2014%20-%20300%20ppi.png?raw=true)
+
+![ROW submenu](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2015%20-%20300%20ppi.png?raw=true)
+
+![COLOR submenu](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2016%20-%20300%20ppi.png?raw=true)
