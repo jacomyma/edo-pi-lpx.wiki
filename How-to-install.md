@@ -16,8 +16,6 @@ Build a fresh image of the default Raspbian distribution on the micro SD card.
 
 More info: https://www.raspberrypi.org/documentation/installation/installing-images/
 
-*If you want to control the Raspberry Pi at a distance, see below. Else, you can just put the micro SD card in the Raspberry Pi, and boot it.*
-
 ## 1.2. Headless install
 
 *[Skip this subsection](#13-since-this-is-your-first-connection-the-raspberry-needs-a-number-of-things) if you can just plug a keyboard, mouse and monitor.*
