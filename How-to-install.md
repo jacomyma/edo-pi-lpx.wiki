@@ -124,3 +124,5 @@ Note: if you have used another path, update the line above.
 ### 2.3.3. Exit the editor, save when prompted to.
 
 The script is now installed, you can shut the Raspberry Pi down.
+
+👉 [How to use](How-to-use)
