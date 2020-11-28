@@ -8,7 +8,7 @@ Follow the steps below for a full install on a Raspberry Pi from a laptop (headl
 
 # 1. Get a fresh Raspberry Pi install
 
-*(skip if you have one ready to use)*
+*[Skip this section](#2-install-edo-pi) if you have one ready to use.*
 
 ## 1.1. Install the Raspberry Pi
 
@@ -20,7 +20,7 @@ More info: https://www.raspberrypi.org/documentation/installation/installing-ima
 
 ## 1.2. Headless install
 
-*(skip if you can just plug a keyboard, mouse and screen)*
+*[Skip this subsection](#13-since-this-is-your-first-connection-the-raspberry-needs-a-number-of-things) if you can just plug a keyboard, mouse and monitor.*
 
 These steps are relevant if you want to control the Raspberry headless, from another computer. If you prefer plugging in a keyboard, mouse and screen, do it since it is much easier. In short, we enable SSH and connect via command line to setup a VNC connection, from which we can see and control the desktop from another computer. We have a few things to do on the Micro SD card before passing it to the Raspberry Pi.
 
