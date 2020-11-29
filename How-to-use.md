@@ -73,19 +73,49 @@ The ratios have been picked from the harmonic series. They cover the most import
 
 The ratios offered for display are the following:
 
-![Harmonic ratios layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%201%20-%20300%20ppi.png?raw=true)
+![Harmonic ratios layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%201%20-%2072%20ppi.png?raw=true)
 
 And here are their classic names:
 
-![Harmonic ratios names on layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%202%20-%20300%20ppi.png?raw=true)
+![Harmonic ratios names on layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%202%20-%2072%20ppi.png?raw=true)
 
-The ratios have been put in front of their [octave complement](https://en.xen.wiki/w/Octave_complement) (with one exception): the 3/2 ratio is to the tonic (2/1) what the tonic is to its complement (4/3). Basically, the complement is the inverse ratio, but we always tweak the ratios by doubles or halves so that they fall between 1 and 2. If this gets confusing, let's just say that the complement defines the exact same note interval (and pad interval) but seen from the point of view of either the lower or the higher note. In addition to that, the [fifth complement](https://en.xen.wiki/w/Fifth_complement) is also sometimes important and has been taken into account.
+I placed each ratio in front of its [octave complement](https://en.xen.wiki/w/Octave_complement) (with one exception): the 3/2 ratio is to the tonic (2/1) what the tonic is to its complement (4/3). Basically, the complement is the inverse ratio, but we always tweak the ratios by doubles or halves so that they fall between 1 and 2. If this gets confusing, let's just say that the complement defines the exact same note interval (and pad interval) but seen from the point of view of either the lower or the higher note. In addition to that, the [fifth complement](https://en.xen.wiki/w/Fifth_complement) is also sometimes important and has been taken into account.
 
 ![Ratios complements](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%204%20-%2072%20ppi.png?raw=true)
 
+## Which ratios should you display?
+
+The important ratios are the simplest. In this context, it means with the smallest numbers, but disregarding any power of 2 (4, 8, 16...). I suggest this order:
+1. 3/2 (Perfect fifth)
+1. 4/3 (Perfect fourth)
+1. 5/3 (Major sixth)
+1. 5/4 (Classic major third)
+1. 6/5 (Classic minor third)
+1. 7/4 (Harmonic seventh)
+1. 7/5 (Narrow tritone)
+1. 7/6 (Septimal minor third)
+1. 8/5 (Classic minor sixth)
+1. 8/7 (Septimal major second)
+1. 9/5 (Just minor seventh)
+1. 9/7 (Septimal major third)
+1. 9/8 (Whole tone)
+1. 10/7 (High tritone)
+1. 10/9 (Small whole tone)
+1. 12/7 (Septimal major sixth)
+
+The paradigm of this system is, in fact, different from the Launchpad's. The highlighted pads do not define a scale, but interesting intervals to explore. The approach I suggest is to pick a few intervals and visualize by yourself how these intervals form patterns by themselves. These patterns would form scales in the traditional sense, but they would also be specific to a given EDO. In that sense, the colors are more of a teaching tool than scales that you can use to compose and improvise.
+
 ## Circle of ratios
 
+Each ratio corresponds to a frequency and a pitch (insofar as a root note has been fixed, in this case the middle C aka MIDI note 60). I assume that we perceive pitches as octave-independent (which can be discussed). Then the notes can be represented in a circle, where we can place precisely each ratio as well as each EDO-note. I used this circle to pick the colors, using the similarly circular topology of hues. This way, ratios that are close also have similar colors.
+
 ![Circle of ratios](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%205%20-%20300%20ppi.png?raw=true)
+
+Remark that octave complements are always on the same horizontal line, because they are by definition to the same distance to the tonic, on top (but in the other direction). Fifth complements are also on parallel lines, but with a different angles: the distance to the tonic must be the same as to the complement's to the fifth.
+
+Also remark that there are not many pitches close to the tonic. This is because I prioritized simple frequency ratios, but it does not mean that these intervals are meaningless.
+
+I pictured below how a few EDO match these ratios. Look at how the points of the stars align with the ratios: sometimes they do, and sometimes they don't. This means that certain ratios are better represented than others in different EDOs. This does not mean that it is worse or better, but it is good to know.
 
 ![EDO 5](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%206%20-%20300%20ppi.png?raw=true)
 
