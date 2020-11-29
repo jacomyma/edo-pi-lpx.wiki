@@ -18,7 +18,7 @@ The ```MPE SETTINGS``` page does not have submenu. Its single page has three are
 * The fourth row represents four settings for the pitch range: 12, 24, 48 and 96 semitones. It must match the setting in the connected synth. 48 is the default value.
 * The bottom-right pad disables the **help**. By default, menu values are followed by a short text flashing on the pads, to help you understand what you are doing. Once you know the menus and/or you find it annoying, disable it here.
 
-Hit this menu's button (top row pad 5) to exit it.
+Hit this menu's button (top row button 5) to exit it.
 
 ![MPE Settings](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2014%20-%20300%20ppi.png?raw=true)
 
@@ -30,28 +30,60 @@ Note: I am pretty sure my implementation is not exactly the MPE norm. I had to l
 
 # LAYOUT MENU
 
-The ```LAYOUT MENU``` has three submenu that can be accessed from the right button column:
+The ```LAYOUT MENU``` has three submenus that can be accessed from the right button column:
 * ```EDO``` sets the divisions of the octave
 * ```ROW``` sets the pads offset between one row and the following
 * ```COLOR``` sets which notes to display
 
-Hit this menu's button (top row pad 6) to exit it.
+Hit this menu's button (top row button 6) to exit it.
 
 # LAYOUT: EDO SUBMENU
 
+Each of the 64 pads represents an equal division of the octave, from 1 to 64. Tap one to set the EDO. The pink pad highlights the classic EDO-12.
+
 ![EDO submenu](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2012%20-%20300%20ppi.png?raw=true)
+
+# LAYOUT: ROW SUBMENU
+
+The top pad row (below the buttons) represent offsets from 1 to 8 between one row and the next. It is similar to the Launchpad X's normal way of operating, except more values are allowed. Offsets below 8 are not offered because they would "omit" certain rows (file an [issue](https://github.com/jacomyma/edo-pi-lpx/issues) if you think you need it).
 
 ![ROW submenu](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2015%20-%20300%20ppi.png?raw=true)
 
+# LAYOUT: COLOR SUBMENU
+
+The paradigm of how pads are displayed is different from the Launchpad X except on one point: **the root note is always displayed, and it is pink**. You get to choose which other notes are highlighted.
+
+Highlighted pads are picked by [frequency ratios](https://en.xen.wiki/w/Ratio). For instance, the ratio [3/2](https://en.xen.wiki/w/3/2), aka the perfect fifth, is very stable and consonant when played along with the root note. You can choose to display this ratio in white or in color, or not at all. It will appear in any EDO, with a twist: it will be dimmed if the pitch of the note is too inexact. Indeed, in a given EDO, certain frequency ratio will be better represented than others. You can find the [properties of different EDO](https://en.xen.wiki/w/EDO#Individual_pages_for_EDOs) on the [Xenharmonic Wiki](https://en.xen.wiki/).
+
+Each row is separated in 2 groups of 4 pads. Each group of 4 pads correspond to one ratio, and three settings:
+* Off (not lightened)
+* White
+* Color (you do not chose the color)
+* The fourth pad flashes information: the ratio and its name in music theory
+
+![Off, white, color, info](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%203%20-%2072%20ppi.png?raw=true)
+
+Depending on your settings, this page may then look like this:
+
 ![COLOR submenu](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2016%20-%20300%20ppi.png?raw=true)
+
+## Ratios
+
+The ratios have been picked from the harmonic series. They cover the most important intervals: the fifth, the fourth, the major and minor thirds... But these names are misleading. The 5 of the fifth, the 4 of the fourth, and the 3 of the thirds correspond to the piano keyboard and the music theory associated with the 12-tone temperament, inherited from the aesthetic criteria of the 18th century European musicians. Of course we are acculturated to EDO-12 but in other EDOs, these names bring more problems than solutions. For instance, I find the harmonic stability of the perfect fifth better represented by the number 3 of its ratio, as the harmonic series grounds how we perceive pitch relations. Similarly, the fourth is the complement of the fifth, and related to the number 3 as well, while the major and minor thirds are related to the number 5. This is confusing.
+
+The ratios offered for display are the following:
 
 ![Harmonic ratios layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%201%20-%20300%20ppi.png?raw=true)
 
+And here are their classic names:
+
 ![Harmonic ratios names on layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%202%20-%20300%20ppi.png?raw=true)
 
-![Off, white, color, info](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%203%20-%20300%20ppi.png?raw=true)
+The ratios have been put in front of their [octave complement](https://en.xen.wiki/w/Octave_complement) (with one exception): the 3/2 ratio is to the tonic (2/1) what the tonic is to its complement (4/3). Basically, the complement is the inverse ratio, but we always tweak the ratios by doubles or halves so that they fall between 1 and 2. If this gets confusing, let's just say that the complement defines the exact same note interval (and pad interval) but seen from the point of view of either the lower or the higher note. In addition to that, the [fifth complement](https://en.xen.wiki/w/Fifth_complement) is also sometimes important and has been taken into account.
 
-![Ratios complements](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%204%20-%20300%20ppi.png?raw=true)
+![Ratios complements](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%204%20-%2072%20ppi.png?raw=true)
+
+## Circle of ratios
 
 ![Circle of ratios](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%205%20-%20300%20ppi.png?raw=true)
 
