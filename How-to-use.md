@@ -1,4 +1,16 @@
-TODO
+# General interface
+* The main 8x8 grid contains pads that send MPE pitch-fluid notes and aftertouch (EDO notes)
+* The top button row allows transposing, accessing menus, and exiting the EDO mode.
+* The right button row is used to navigate in submenus.
+
+The ```EXIT``` button switches the Launchpad X to its original functioning, but keeps it connected to all MIDI devices connected. There is currently no other way to come back to EDO mode than rebooting the Raspberry Pi.
+
+The first menu (MPE SETTINGS) is about the connected synth. The second menu (LAYOUT SETTINGS) is about the Launchpad X. The 8x8 pad colors and the notes they send depend on the configuration set in the second menu.
+
+![General layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2013%20-%20300%20ppi.png?raw=true)
+
+# TODO
+
 
 ![Harmonic ratios layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%201%20-%20300%20ppi.png?raw=true)
 
@@ -23,8 +35,6 @@ TODO
 ![EDO 22](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2011%20-%20300%20ppi.png?raw=true)
 
 ![EDO submenu](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2012%20-%20300%20ppi.png?raw=true)
-
-![General layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2013%20-%20300%20ppi.png?raw=true)
 
 ![MPE Settings](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2014%20-%20300%20ppi.png?raw=true)
 
