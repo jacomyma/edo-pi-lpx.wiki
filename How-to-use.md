@@ -3,9 +3,11 @@
 * The top button row allows transposing, accessing menus, and exiting the EDO mode.
 * The right button row is used to navigate in submenus.
 
-The ```EXIT``` button switches the Launchpad X to its original functioning, but keeps it connected to all MIDI devices connected. There is currently no other way to come back to EDO mode than rebooting the Raspberry Pi.
+The ```EXIT``` button (last of top row) switches the Launchpad X to its original functioning, but keeps it connected to all MIDI devices connected. There is currently no other way to come back to EDO mode than rebooting the Raspberry Pi.
 
-The first menu (MPE SETTINGS) is about the connected synth. The second menu (LAYOUT SETTINGS) is about the Launchpad X. The 8x8 pad colors and the notes they send depend on the configuration set in the second menu.
+The first menu ```MPE SETTINGS``` is about the connected synth. The second menu ```LAYOUT SETTINGS``` is about the Launchpad X. The 8x8 grid's pad colors and notes depend on the configuration set in the second menu.
+
+**Transposition** mostly functions like the Launchpad X's normal operation. The blue buttons (top row 1 and 2) shift the octave up and down, and the pink buttons (top row 3 and 4) shift the notes by one increment. Of course, the increment is not the semitone but depends on the divisions of octave (except in 12 EDO). Minor difference the normal mode: changing these settings will interrupt notes currently played.
 
 ![General layout](https://github.com/jacomyma/edo-pi-lpx/blob/master/resources/Artboard%2013%20-%20300%20ppi.png?raw=true)
 
