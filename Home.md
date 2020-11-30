@@ -1,4 +1,4 @@
-Welcome to the *EDO-PI* wiki!
+# Welcome to the *EDO-PI* wiki!
 
 *EDO-PI* is a Python script is to install on a Raspberry Pi. It transforms a Launchpad X into a [EDO](https://en.xen.wiki/w/EDO) expressive controller (equal divisions of the octave). Set any EDO from 1 to 64. No intervention on the Raspberry Pi needed after installation, it auto-connects to all other MIDI devices on boot.
 
